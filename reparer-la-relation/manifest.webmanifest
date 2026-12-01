@@ -1,0 +1,8 @@
+{
+  "name": "Réparer la relation",
+  "short_name": "Réparer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#df7130",
+  "theme_color": "#df7130"
+}
