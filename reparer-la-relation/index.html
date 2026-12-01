@@ -5,40 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Réparer">
-  <meta name="theme-color" content="#df7130">
-  <meta name="format-detection" content="telephone=no">
-  <title>Réparer la relation</title>
+  <meta name="theme-color" content="#f0f0f2">
+  <title>Réparer</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;background:#f0f0f2;color:#161617;font-family:Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+    .screen{position:relative;max-width:430px;min-height:100dvh;margin:0 auto;display:flex;flex-direction:column;align-items:center;
+      padding:calc(env(safe-area-inset-top) + 70px) 24px calc(env(safe-area-inset-bottom) + 40px)}
+    .close{position:absolute;top:calc(env(safe-area-inset-top) + 64px);right:18px;width:28px;height:28px;border:0;background:none;display:grid;place-items:center;opacity:.9}
+    .logo{margin-top:90px;width:274px;max-width:72vw;height:auto}
+    .lead{margin-top:14px;font-size:18px;line-height:1.3;text-align:center;max-width:340px}
+    .art{flex:1;display:flex;align-items:center;justify-content:center;width:100%;padding:16px 0}
+    .art img{width:100%;max-width:340px;height:auto}
+    .btn{width:264px;height:56px;border:0;border-radius:28px;background:#161617;color:#fff;font:600 18px Outfit,system-ui,sans-serif;cursor:pointer}
+    .btn:active{transform:scale(.98)}
+    @media (max-height:700px){.logo{margin-top:40px}.art img{max-width:260px}}
+  </style>
 </head>
 <body>
-<main class="app">
-
-  <!-- 00 · Accueil -->
-  <section class="screen" id="s00" data-screen="00" style="--gt:94;--gb:75">
-    <div class="spacer top"></div>
-    <div class="art-wrap" style="--y0:148.1;--h:283">
-      <div class="art">
-        <img src="assets/05-rond.svg" width="265.3" height="270.6" alt="" style="--x:73.85;--y:148.66;--w:265.3;--hh:270.6">
-        <img src="assets/00-couple.svg" width="302.679" height="282.917" alt="" style="--x:44.61;--y:148.1;--w:302.679;--hh:282.917">
-      </div>
-    </div>
-    <div class="texts" style="margin-top:22.3px">
-      <h1 class="title">Réparer la relation</h1>
-      <p class="lead">Un espace pour se parler, se comprendre et avancer à deux, un petit pas à la fois.</p>
-    </div>
-    <div class="spacer bottom"></div>
-    <footer class="actions" style="gap:12px">
-      <button class="btn" type="button" disabled style="opacity:.7;cursor:default">Bientôt disponible</button>
-    </footer>
-  </section>
-
-</main>
-<script src="../app.js?v=3"></script>
+  <main class="screen">
+    <button class="close" type="button" aria-label="Fermer"><img src="assets/fermer.svg" width="16" height="16" alt=""></button>
+    <h1><img class="logo" src="assets/logo.svg" width="274" height="62" alt="Réparer"></h1>
+    <p class="lead">Envie de faire la paix ?<br>L'appli qui fait le lien entre vous<br>et la personne que vous aimez.</p>
+    <div class="art"><img src="assets/accueil-doigts.png" width="340" height="340" alt="Deux petits doigts qui se réconfortent, l'un porte un pansement"></div>
+    <button class="btn" type="button">Commencer</button>
+  </main>
 </body>
 </html>

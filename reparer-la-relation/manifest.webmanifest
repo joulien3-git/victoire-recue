@@ -3,6 +3,6 @@
   "short_name": "Réparer",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#df7130",
-  "theme_color": "#df7130"
+  "background_color": "#f0f0f2",
+  "theme_color": "#f0f0f2"
 }
